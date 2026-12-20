@@ -45,7 +45,7 @@ GitHub Packages đã ghi nhận tag `1.0.0`. Digest của phiên bản trên Git
 
 - Digest: `sha256:0c50c7317cf3c284131f87719d77d20915ed9e0f7df5be67de1d5e32c326a583`
 - Chế độ hiển thị hiện tại: `public`
-- Ảnh đính kèm được chụp khi package còn ở chế độ `private`: [ảnh chụp tag 1.0.0](BAI-3-GitHub-Packages-1.0.0.png).
+- [Ảnh chụp GitHub Packages](BAI-3-GitHub-Packages-1.0.0.png) hiển thị tag `1.0.0` và nhãn **Public**.
 - [Package payment-service](https://github.com/users/pgtrunghd/packages/container/package/payment-service)
 - [Phiên bản 1.0.0 trên GitHub Packages](https://github.com/users/pgtrunghd/packages/container/payment-service/1805246704)
 
